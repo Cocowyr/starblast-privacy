@@ -28,13 +28,13 @@
     <p>Offline Games Privacy Policy</p>
   </header>
   <main>
-    <p style="text-align:center; color:#666;">最后更新日期 / Last Updated: 2026-11-24</p>
+    <p style="text-align:center; color:#666;">最后更新日期 / Last Updated: 2026-12-03</p>
 
     <div class="card">
       <p class="lang">中文</p>
-      <p>感谢您使用「离线游戏」。这是一款完全离线可玩的三消闯关游戏。本应用不含任何广告，也不接入任何广告 SDK。本政策说明我们在游戏进度存储方面的隐私实践。</p>
+      <p>感谢您使用「离线游戏」。这是一款三消闯关游戏。游戏本身无需联网即可完整游玩，但应用内展示广告，因此会接入第三方广告 SDK。本政策说明我们在游戏进度存储与广告展示方面的隐私实践。</p>
       <p class="lang">English</p>
-      <p>Thank you for using "Offline Games", a fully offline match-3 puzzle game. This app contains no advertising and does not integrate any ad SDK. This policy explains our privacy practices regarding game progress storage.</p>
+      <p>Thank you for using "Offline Games", a match-3 puzzle game. The game itself is fully playable offline, but the app displays advertisements and therefore integrates third-party ad SDKs. This policy explains our privacy practices regarding game progress storage and ad delivery.</p>
     </div>
 
     <div class="card">
@@ -44,39 +44,77 @@
         <li>应用不要求注册、登录或提供任何个人身份信息。</li>
         <li>您的关卡进度、星星数、最高分、道具数量与设置偏好仅保存在本机设备（UserDefaults / 本地存储），不会上传任何服务器。</li>
         <li>应用无需联网即可完整游玩，游戏内容全部打包在应用内。</li>
-        <li>本应用不收集、不传输任何用户数据，不进行任何形式的用户追踪，因此不会弹出「App 跟踪透明度（ATT）」授权请求。</li>
+        <li>除广告展示所需的信息外（详见第 2 节），本应用不收集、不传输您的个人身份信息。</li>
+        <li>由于应用内展示广告，首次启动时系统会弹出「App 跟踪透明度（ATT）」授权请求。是否授权由您决定，拒绝授权不影响任何游戏内容。</li>
       </ul>
       <p class="lang">English</p>
       <ul>
         <li>No registration, login, or personal identification is required.</li>
         <li>Your level progress, star count, high scores, power-up inventory, and preferences are stored only on your device (UserDefaults / local storage) and are never uploaded to any server.</li>
         <li>The game is fully playable offline; all game content is bundled inside the app.</li>
-        <li>The app does not collect or transmit any user data and performs no tracking of any kind, so no App Tracking Transparency (ATT) prompt is shown.</li>
+        <li>Apart from the information required to serve ads (see Section 2), the app does not collect or transmit your personally identifying information.</li>
+        <li>Because the app displays advertisements, the system shows an App Tracking Transparency (ATT) prompt on first launch. The choice is yours, and declining does not affect any game content.</li>
       </ul>
     </div>
 
     <div class="card">
-      <h2>2. 无广告与无追踪 / No Ads, No Tracking</h2>
+      <h2>2. 广告与追踪 / Advertising and Tracking</h2>
       <p class="lang">中文</p>
-      <p>本应用不包含任何广告，不接入任何第三方广告 SDK，不会读取广告标识符（IDFA）或任何设备标识符，不会出于广告投放、频次控制、反作弊或效果归因等目的收集设备信息。</p>
+      <p>本应用接入第三方广告聚合服务（穿山甲 / 巨量引擎及其聚合的广告平台），用于展示开屏广告、横幅广告、插屏广告与激励视频广告。游戏内容本身不依赖联网，广告位在无网络时会自动跳过，不影响正常游玩。</p>
+      <h3>广告可能收集的信息</h3>
+      <ul>
+        <li>设备信息：设备型号、系统版本、屏幕尺寸、语言与地区、网络类型（Wi-Fi / 蜂窝）。</li>
+        <li>标识符：仅在您于「App 跟踪透明度（ATT）」中授权后，才会访问广告标识符（IDFA）；未授权时使用非个性化的设备标识用于频次控制与反作弊。</li>
+        <li>广告交互数据：广告的展示、点击、关闭时间，以及激励视频是否完整观看（用于判断是否发放游戏内奖励）。</li>
+      </ul>
+      <h3>用途</h3>
+      <ul>
+        <li>投放与展示广告、控制同一广告的出现频次。</li>
+        <li>统计广告效果与归因，防止广告作弊。</li>
+        <li>判断激励视频是否看完，从而决定是否发放复活机会、双倍星星等游戏内奖励。</li>
+      </ul>
+      <h3>您可以选择</h3>
+      <ul>
+        <li>在系统「设置 → 隐私与安全性 → 跟踪」中随时关闭本应用的跟踪授权。</li>
+        <li>在系统「设置 → 隐私与安全性 → Apple 广告」中限制个性化广告。</li>
+        <li>拒绝授权后，您仍会看到广告，但个性化程度降低；游戏的全部关卡与功能均不受影响。</li>
+      </ul>
       <p class="lang">English</p>
-      <p>This app contains no advertising and integrates no third-party ad SDK. It does not access the advertising identifier (IDFA) or any other device identifier, and does not collect device information for ad delivery, frequency capping, anti-fraud, or attribution purposes.</p>
+      <p>This app integrates a third-party ad mediation service (Pangle / ByteDance and the ad networks it mediates) to display splash, banner, interstitial, and rewarded video ads. The game content itself does not depend on a network connection; ad slots are skipped automatically when offline and never block gameplay.</p>
+      <h3>Information ads may collect</h3>
+      <ul>
+        <li>Device information: device model, OS version, screen size, language and region, network type (Wi-Fi / cellular).</li>
+        <li>Identifiers: the advertising identifier (IDFA) is accessed only if you grant permission in the App Tracking Transparency (ATT) prompt. Without permission, a non-personal device identifier is used for frequency capping and anti-fraud.</li>
+        <li>Ad interaction data: when an ad was shown, clicked, or closed, and whether a rewarded video was watched to completion (used to decide whether an in-game reward is granted).</li>
+      </ul>
+      <h3>Purposes</h3>
+      <ul>
+        <li>Delivering and displaying ads and capping how often the same ad appears.</li>
+        <li>Measuring ad performance and attribution, and preventing ad fraud.</li>
+        <li>Determining whether a rewarded video was watched to completion, so the app can decide whether to grant in-game rewards such as a revive or double stars.</li>
+      </ul>
+      <h3>Your choices</h3>
+      <ul>
+        <li>You can turn off tracking permission for this app at any time in Settings → Privacy &amp; Security → Tracking.</li>
+        <li>You can limit personalized ads in Settings → Privacy &amp; Security → Apple Advertising.</li>
+        <li>If you decline, you will still see ads, but they will be less personalized. No level or feature of the game is affected.</li>
+      </ul>
     </div>
 
     <div class="card">
       <h2>3. 数据共享 / Data Sharing</h2>
       <p class="lang">中文</p>
-      <p>我们不收集、不出售、不共享任何个人信息。您的数据不会离开您的设备。</p>
+      <p>我们不会出售您的个人信息。游戏进度数据仅保存在您的设备本地，不会上传。广告相关信息会由上述第三方广告服务商按其自身隐私政策收集与处理，我们不额外留存。</p>
       <p class="lang">English</p>
-      <p>We do not collect, sell, or share any personal information. Your data never leaves your device.</p>
+      <p>We do not sell your personal information. Game progress is stored only on your device and is never uploaded. Advertising-related information is collected and processed by the third-party ad providers described above under their own privacy policies; we do not retain it separately.</p>
     </div>
 
     <div class="card">
       <h2>4. 未成年人 / Children</h2>
       <p class="lang">中文</p>
-      <p>本应用不会收集任何用户的个人信息，亦不会主动识别用户年龄。所有游戏进度与设置均仅保存在您的设备本地。本应用适合 12 岁及以上用户使用。</p>
+      <p>本应用不会主动识别用户年龄，所有游戏进度与设置均仅保存在您的设备本地。本应用适合 12 岁及以上用户使用。若您是未成年人，请在监护人指导下使用，并由监护人决定是否授予广告跟踪权限。</p>
       <p class="lang">English</p>
-      <p>This app does not collect any personal information from any user and does not attempt to identify a user's age. All game progress and settings are stored only on your device. This app is suitable for users aged 12 and above.</p>
+      <p>This app does not attempt to identify a user's age, and all game progress and settings are stored only on your device. This app is suitable for users aged 12 and above. If you are a minor, please use the app under the guidance of a guardian, who should decide whether to grant ad tracking permission.</p>
     </div>
 
     <div class="card">
